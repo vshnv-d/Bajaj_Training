@@ -1,4 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<session version="1.0">
-<refactoring comment="Rename type &apos;com.training.org.Player&apos; to &apos;StaticVariableExamples&apos;&#x0D;&#x0A;- Original project: &apos;IplExample&apos;&#x0D;&#x0A;- Original element: &apos;com.training.org.Player&apos;&#x0D;&#x0A;- Renamed element: &apos;com.training.org.StaticVariableExamples&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;Player&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;com.training.org{Player.java[Player" matchStrategy="1" name="StaticVariableExamples" qualified="false" references="true" similarDeclarations="false" stamp="1776400017475" textual="false" version="1.0"/>
-</session>

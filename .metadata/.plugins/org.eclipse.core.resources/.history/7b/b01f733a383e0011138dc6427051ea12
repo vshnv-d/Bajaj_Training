@@ -1,7 +1,0 @@
-package com.training.org;
-
-public class StreamExampleMain {
-	public static void main(String[] args) {
-		//Write a program to accept list of names and seperate according to initial letter
-	}
-}

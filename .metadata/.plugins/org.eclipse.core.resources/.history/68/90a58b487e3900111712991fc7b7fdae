@@ -1,8 +1,0 @@
-package com.training.com;
-
-public class Customer {
-	private String custName;
-	private String custAddress;
-	private String custMobileNo;
-	private double accBal;
-}
