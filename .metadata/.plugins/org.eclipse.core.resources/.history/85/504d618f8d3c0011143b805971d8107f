@@ -1,0 +1,14 @@
+package com.training.org;
+
+import java.io.FileInputStream;
+import java.io.FileNotFoundException;
+
+public class UpdateExcel {
+
+	public static void main(String[] args) throws FileNotFoundException {
+		FileInputStream fis = new FileInputStream("StudentData.xlsx");
+		
+
+	}
+
+}

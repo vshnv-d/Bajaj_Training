@@ -1,0 +1,10 @@
+package com.training.org;
+
+public interface Payment {
+	
+		void pay();
+		default void logTransaction(double number) {
+			System.out.println("Logger value : "+number);
+		}
+	
+}

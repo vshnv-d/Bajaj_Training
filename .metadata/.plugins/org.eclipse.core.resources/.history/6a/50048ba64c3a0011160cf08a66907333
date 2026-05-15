@@ -1,0 +1,11 @@
+package com.training.org;
+
+public class OnlineOrder {
+	private int orderId;
+	private String productName;
+	private double amount;
+	private String deliverableAddress;
+	private String status;
+	
+	
+}

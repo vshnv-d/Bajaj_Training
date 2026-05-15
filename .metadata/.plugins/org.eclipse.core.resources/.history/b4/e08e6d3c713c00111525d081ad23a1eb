@@ -1,0 +1,8 @@
+
+public abstract class A {
+	public abstract void greetings();
+}
+
+class B extends A{
+	
+}

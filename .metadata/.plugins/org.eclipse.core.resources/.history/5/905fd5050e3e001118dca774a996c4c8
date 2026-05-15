@@ -1,0 +1,20 @@
+package com.training.org;
+
+import java.util.logging.FileHandler;
+
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+
+public class MainClass {
+
+	public static void main(String[] args) {
+		FileHandler fileHandler = new FileHandler();
+		Logger logger=LoggerFactory.getLogger(MainClass.class);
+//		logger.info("Hello World");
+//		logger.warn("Warning!");
+		
+		
+
+	}
+
+}

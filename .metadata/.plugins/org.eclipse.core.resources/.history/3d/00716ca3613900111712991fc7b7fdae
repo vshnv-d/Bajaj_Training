@@ -1,0 +1,6 @@
+package com.training.org;
+
+public class WageEmployee extends Employee{
+	private String month;
+	private int workingHours;
+}

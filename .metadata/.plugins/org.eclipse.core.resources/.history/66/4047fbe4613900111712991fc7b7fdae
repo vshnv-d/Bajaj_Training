@@ -1,0 +1,36 @@
+package com.training.org;
+
+public class WageEmployee extends Employee {
+	private String month;
+	private int workingHours;
+
+	public WageEmployee() {
+		super();
+		this.month = "";
+		this.workingHours = 0;
+	}
+
+	public WageEmployee(String month, int empId, String name, double basicSalary) {
+		super(empId, name, basicSalary);
+		this.month=month;
+		
+	}
+}
+
+	switch(month)
+	{
+	
+	case "jan","Mar", "May", "July","Aug", "Oct","Dec":
+		System.out.println("31 days");
+		break;
+	case "Apr", "June", "Sep", "Nov":
+		System.out.println("30 days");
+		break;
+	case "Feb":
+		System.out.println("28 or 29 days");
+		break;
+	default:
+		System.out.println("Enter Correct Month");
+	}
+
+

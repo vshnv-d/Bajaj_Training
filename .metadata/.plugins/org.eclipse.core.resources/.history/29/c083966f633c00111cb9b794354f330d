@@ -1,0 +1,79 @@
+package com.training.org;
+
+public class OnlineOrder {
+	private int orderId;
+	private String productName;
+	private double amount;
+	private String deliverableAddress;
+	private String status;
+	
+	
+	public OnlineOrder(int orderId, String productName, double amount, String deliverableAddress, String status) {
+		super();
+		this.orderId = orderId;
+		this.productName = productName;
+		this.amount = amount;
+		this.deliverableAddress = deliverableAddress;
+		this.status = status;
+	}
+
+
+	public int getOrderId() {
+		return orderId;
+	}
+
+
+	public void setOrderId(int orderId) {
+		this.orderId = orderId;
+	}
+
+
+	public String getProductName() {
+		return productName;
+	}
+
+
+	public void setProductName(String productName) {
+		this.productName = productName;
+	}
+
+
+	public double getAmount() {
+		return amount;
+	}
+
+
+	public void setAmount(double amount) {
+		this.amount = amount;
+	}
+
+
+	public String getDeliverableAddress() {
+		return deliverableAddress;
+	}
+
+
+	public void setDeliverableAddress(String deliverableAddress) {
+		this.deliverableAddress = deliverableAddress;
+	}
+
+
+	public String getStatus() {
+		return status;
+	}
+
+
+	public void setStatus(String status) {
+		this.status = status;
+	}
+
+
+	@Override
+	public String toString() {
+		return "OnlineOrder [orderId=" + orderId + ", productName=" + productName + ", amount=" + amount
+				+ ", deliverableAddress=" + deliverableAddress + ", status=" + status + "]";
+	}
+	
+	
+	
+}

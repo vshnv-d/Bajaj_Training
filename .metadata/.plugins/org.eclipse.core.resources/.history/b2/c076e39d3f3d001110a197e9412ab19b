@@ -1,0 +1,13 @@
+package com.training.com;
+
+import java.util.ArrayList;
+import java.util.Date;
+
+public class Project {
+
+	private String projectName;
+	private String projectManager;
+	private ArrayList<String> teamMembers;
+	private Date startDate;
+	
+}

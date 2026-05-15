@@ -1,0 +1,13 @@
+package com.training.org;
+
+import org.apache.poi.ss.usermodel.Workbook;
+
+public class WriteExcel {
+
+	public static void main(String[] args) {
+		
+		Workbook wb = new XSSFWorkbook();
+
+	}
+
+}

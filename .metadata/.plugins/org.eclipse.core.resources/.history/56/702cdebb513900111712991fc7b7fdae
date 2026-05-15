@@ -1,0 +1,19 @@
+package com.training.org;
+
+import java.util.ArrayList;
+
+public class ComplexMain {
+
+	public static void main(String[] args) {
+		Complex c1 = new Complex();
+		c1.showValues();
+		Complex c2 = new Complex(2, 4);
+		c2.showValues();
+		
+		ArrayList<Complex> complexList= new ArrayList<Complex>();
+		
+		complexList.add(10, 20);
+
+	}
+
+}

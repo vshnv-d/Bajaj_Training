@@ -1,0 +1,22 @@
+package com.training.org;
+
+class Example{
+
+	public Example() {
+		System.out.println("Example Constructor");
+	}
+	
+	public void Message() {
+		System.out.println("Welocome to debugging block");
+	}
+	
+}
+
+public class DebugExample {
+
+	public static void main(String[] args) {
+		
+
+	}
+
+}

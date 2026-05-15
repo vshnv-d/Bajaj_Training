@@ -1,0 +1,49 @@
+package com.training.org;
+
+import java.text.DateFormat;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.Date;
+
+public class Project {
+	private String projectName;
+	private String clientName;
+	private ArrayList<String> techStack;
+	private ArrayList<Employee> projMembers;
+	private Date startDate;
+	
+	
+	
+	
+	public Project() {
+		super();
+		this.projectName = "";
+		this.clientName = "";
+		this.techStack = new ArrayList<>();
+	
+		this.projMembers = new ArrayList<>();
+	}
+
+
+	
+
+
+	public Project(String projectName, String clientName, ArrayList<String> techStack, ArrayList<Employee> projMembers,
+			Date startDate) {
+		super();
+		this.projectName = projectName;
+		this.clientName = clientName;
+		this.techStack = techStack;
+		this.projMembers = projMembers;
+		this.startDate = startDate;
+	}
+
+
+
+
+
+	
+	
+	
+	
+}

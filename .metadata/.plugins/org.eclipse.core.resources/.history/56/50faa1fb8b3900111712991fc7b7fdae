@@ -1,0 +1,52 @@
+package com.training.org;
+
+abstract class BankAccount{
+	protected double balance;
+	
+	public BankAccount() {
+		
+	}
+	
+	public void deposit(double amount) {
+		balance+=amount;
+		System.out.println(amount + " Deposited");
+	}
+	public abstract void withdraw(double amount);
+
+	@Override
+	public String toString() {
+		return "BankAccount [balance=" + balance + "]";
+	}
+	
+}
+
+class SavingAccount extends BankAccount{
+
+	@Override
+	public void withdraw(double amount) {
+		
+		
+	}
+	
+}
+
+class CurrentAccount extends BankAccount{
+
+	@Override
+	public void withdraw(double amount) {
+		// TODO Auto-generated method stub
+		
+	}
+	
+}
+
+
+
+public class MainExample {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

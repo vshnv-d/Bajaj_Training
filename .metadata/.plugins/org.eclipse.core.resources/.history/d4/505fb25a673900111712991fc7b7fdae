@@ -1,0 +1,12 @@
+package com.training.org;
+
+import java.util.ArrayList;
+
+public class Project {
+	private String projectName;
+	private String clientName;
+	String[] techStack;
+	ArrayList<Employee> empList = new ArrayList<Employee>();
+	
+	
+}

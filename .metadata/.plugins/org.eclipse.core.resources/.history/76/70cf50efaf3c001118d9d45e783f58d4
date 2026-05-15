@@ -1,0 +1,14 @@
+package co.training.org;
+
+public class StackMain {
+
+	public static void main(String[] args) {
+		
+
+	}
+
+}
+
+class Stack<T>{
+	
+}

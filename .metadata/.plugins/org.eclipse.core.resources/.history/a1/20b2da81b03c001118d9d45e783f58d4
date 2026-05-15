@@ -1,0 +1,18 @@
+package co.training.org;
+
+import java.util.Stack;
+
+public class StackMain {
+
+	public static void main(String[] args) {
+	>
+	}
+
+}
+
+class GenericStack<T>{
+	T value;
+	
+	Stack<T> genStack = new Stack<>();
+	
+}

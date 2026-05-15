@@ -1,0 +1,62 @@
+package com.training.org;
+
+import java.util.ArrayList;
+import java.util.Scanner;
+
+public class ZOrganization {
+
+	public static void main(String[] args) {
+
+		ArrayList<Employee> empList = new ArrayList<Employee>();
+		char ch;
+		Scanner sc = new Scanner(System.in);
+
+		do {
+			System.out.println("\n1]Add Employee\n2]Display Employee\n3]Search Employee\n4]Delete Employee");
+			System.out.println("Enter choice: ");
+			int choice = sc.nextInt();
+
+			switch (choice) {
+			case 1:
+				System.out.println("Enter empId");
+				int id = sc.nextInt();
+				System.out.println("Enter Name");
+				String name = sc.next();
+				System.out.println("Enter basic Salary");
+				double sal = sc.nextDouble();
+
+				empList.add(new Employee(id, name, sal));
+				System.out.println("Employee Added Successfully...");
+				break;
+
+			case 2:
+				for (Employee e : empList) {
+					System.out.println(e);
+				}
+				break;
+			case 3:
+				System.out.println("Enter Emp Id: ");
+				int empId = sc.nextInt();
+
+				for (Employee e : empList) {
+					if (e.getEmpId() == empId) {
+						System.out.println(e);
+					}
+				}
+				break;
+			case 4:
+				System.out.println("Enter emp Id:");
+				empId = sc.nextInt();
+				for(Employee e : empList) {
+					if(e.getEmpId()==empId) {
+						empList.remove(e);
+					}
+				}
+			}
+
+			System.out.println("\nDo you want to continue...");
+			ch = sc.next().charAt(0);
+		} while (ch == 'y' || ch == 'Y');
+	}
+
+}

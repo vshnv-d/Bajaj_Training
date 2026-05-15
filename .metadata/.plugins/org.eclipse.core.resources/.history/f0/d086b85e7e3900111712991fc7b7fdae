@@ -1,0 +1,25 @@
+package com.training.com;
+
+public class Customer {
+	private String custName;
+	private String custAddress;
+	private String custMobileNo;
+	private double accBal;
+	
+	public Customer() {
+		this.custName = "";
+		this.custAddress = "";
+		this.custMobileNo="";
+		this.accBal=0.0;
+	}
+
+	public Customer(String custName, String custAddress, String custMobileNo, double accBal) {
+		super();
+		this.custName = custName;
+		this.custAddress = custAddress;
+		this.custMobileNo = custMobileNo;
+		this.accBal = accBal;
+	}
+	
+	
+}

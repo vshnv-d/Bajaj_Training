@@ -1,0 +1,10 @@
+package com.training.org;
+
+import java.sql.Connection;
+
+public class DbCon {
+
+	public static Connection getConnection() throws Exception{
+		
+	}
+}

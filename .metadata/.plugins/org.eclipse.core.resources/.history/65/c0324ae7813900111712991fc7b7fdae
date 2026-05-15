@@ -1,0 +1,15 @@
+package com.training.com;
+
+import java.util.ArrayList;
+
+public class Test1 {
+
+	public static void main(String[] args) {
+		
+			ArrayList<Customer> custList = new ArrayList<Customer>();
+			custList.add(new Customer("AAA", "Pune", "8498392729", 10000));
+			
+
+	}
+
+}

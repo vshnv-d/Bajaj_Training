@@ -1,0 +1,12 @@
+package com.training.org;
+
+interface Multiply{
+	int mul(int a, int b);
+}
+
+public class Test {
+	public static void main(String[] args) {
+		
+		
+	}
+}

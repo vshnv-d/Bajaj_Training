@@ -1,0 +1,20 @@
+package com.training.org;
+
+public class PaymentInterfaceMain {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Payment payObj = new CreditCardPayment();
+		payObj.logTransaction(10000);
+		payObj.pay(-34);
+		System.out.println("End");
+		
+	}
+
+}
+
+
+
+
+
+

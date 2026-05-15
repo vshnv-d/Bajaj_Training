@@ -1,0 +1,7 @@
+package com.training.com;
+
+public class Bank {
+	private String bankName;
+	private String bankLoc;
+	
+}

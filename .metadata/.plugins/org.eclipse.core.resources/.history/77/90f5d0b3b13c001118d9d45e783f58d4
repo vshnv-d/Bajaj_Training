@@ -1,0 +1,22 @@
+package co.training.org;
+
+import java.util.ArrayList;
+
+public class StackMain {
+
+	public static void main(String[] args) {
+		
+		
+	} 
+
+}
+
+class GenericStack<T>{
+	T[] stack;
+	private int top;
+	private int capacity;
+	
+	
+	
+	
+}

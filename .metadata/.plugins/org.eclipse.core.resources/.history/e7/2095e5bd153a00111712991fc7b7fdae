@@ -1,0 +1,19 @@
+package com.training.org;
+
+public class StaticVariablesExamples{
+	
+}
+
+public class StaticVariableExamples {
+
+	static String league = "IPL";
+	String name;
+	
+	public StaticVariableExamples(String name) {
+		super();
+		this.name = name;
+	}
+	
+}
+
+

@@ -1,0 +1,13 @@
+package com.training.org;
+
+public class ComplexMain {
+
+	public static void main(String[] args) {
+		Complex c1 = new Complex();
+		c1.showValues();
+		Complex c2 = new Complex(2, 4);
+		c2.showValues();
+
+	}
+
+}

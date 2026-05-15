@@ -1,0 +1,20 @@
+package com.training.org;
+
+public class Customer {
+
+	private int custId;
+	private String custName;
+	private String custAddress;
+	private String custMobile;
+	
+	
+	public Customer(int custId, String custName, String custAddress, String custMobile) {
+		super();
+		this.custId = custId;
+		this.custName = custName;
+		this.custAddress = custAddress;
+		this.custMobile = custMobile;
+	}
+	
+	
+}

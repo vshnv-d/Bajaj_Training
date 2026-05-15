@@ -1,0 +1,12 @@
+package com.training.com;
+
+import java.util.ArrayList;
+
+public class Sbi extends Bank{
+	private double savingBankInterestRate;
+	private double FDRates;
+	private double currentAccountRates;
+	private ArrayList<Customer> custList;
+	
+	
+}

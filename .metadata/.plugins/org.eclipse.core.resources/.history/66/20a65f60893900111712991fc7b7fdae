@@ -1,0 +1,13 @@
+package com.training.org;
+
+abstract class Employee {
+	protected String name;
+	protected int id;
+	public Employee(String name, int id) {
+		super();
+		this.name = name;
+		this.id = id;
+	}
+	
+	public abstract double calculateSalary();
+}
